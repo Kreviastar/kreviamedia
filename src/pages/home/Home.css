@@ -1,0 +1,7 @@
+.Home{
+    display: grid;
+    position: relative;
+    grid-template-columns: 18rem auto 20rem;
+    z-index: 3;
+    gap: 1rem;
+}
